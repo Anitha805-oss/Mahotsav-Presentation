@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Deployment Strategies</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:
+linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.85)),
+url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+padding:40px;
+color:white;
+}
+
+.container{
+background:rgba(255,255,255,0.08);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(8px);
+}
+
+h1{
+font-size:50px;
+color:#00fff7;
+text-shadow:0 0 15px cyan;
+margin-bottom:30px;
+}
+
+.section{
+margin-bottom:35px;
+}
+
+.section h2{
+color:#00fff7;
+margin-bottom:10px;
+}
+
+.section p{
+font-size:20px;
+line-height:1.8;
+}
+
+img{
+width:100%;
+margin-top:20px;
+border-radius:15px;
+box-shadow:0 0 20px cyan;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Deployment Strategies</h1>
+
+<div class="section">
+<h2>Blue-Green Deployment</h2>
+<p>
+Two identical environments are maintained. One is live while the other
+is updated. Traffic switches after successful testing.
+</p>
+</div>
+
+<div class="section">
+<h2>Canary Deployment</h2>
+<p>
+New features are released to a small group of users before complete rollout.
+</p>
+</div>
+
+<div class="section">
+<h2>Rolling Deployment</h2>
+<p>
+Application updates happen gradually server by server without downtime.
+</p>
+</div>
+
+<div class="section">
+<h2>Serverless Deployment</h2>
+<p>
+Applications run without managing servers using services like AWS Lambda.
+</p>
+</div>
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+</body>
+</html>
